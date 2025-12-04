@@ -1,0 +1,25 @@
+{
+    "name": "s-drozdov/check-psr4",
+    "description": "A simple bash tool for PSR-4 project analysis",
+    "type": "library",
+    "license": "MIT",
+    "bin": [
+        "bin/checkPsr4"
+    ],
+    "keywords": [
+        "php",
+        "code",
+        "inspection"
+    ],
+    "authors": [
+        {
+            "name": "Sergei Drozdov"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "support": {
+        "issues": "https://github.com/s-drozdov/check-psr4/issues",
+        "source": "https://github.com/s-drozdov/check-psr4"
+    }
+}
