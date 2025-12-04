@@ -1,4 +1,4 @@
-#!/usr/bin/env
+#!/usr/bin/env bash
 
 OUTPUT=$(composer dump-autoload --optimize --verbose 2>&1)
 STATUS=$?
